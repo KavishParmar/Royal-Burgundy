@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+/data/db.json
+/invitima.com/
+/_DataURI/
+/the-royal-gateway-wedding-invitation-template-invitima.assets.Woblo/
